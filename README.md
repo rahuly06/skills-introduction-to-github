@@ -1,5 +1,9 @@
 # Introduction to GitHub
 
+This repository is my GitHub Skills practice workspace. The exercise walks through creating a branch, committing a file, opening a pull request and merging changes.
+
+The workflow badges below track the exercise. See [the workflow definitions](.github/workflows) to explore how GitHub Actions guides each step. The original course instructions are preserved below.
+
 <!-- ![](https://github.com/rahuly06/skills-introduction-to-github/actions/workflows/0-start-exercise.yml/badge.svg) -->
 ![](https://github.com/rahuly06/skills-introduction-to-github/actions/workflows/1-create-a-branch.yml/badge.svg)
 ![](https://github.com/rahuly06/skills-introduction-to-github/actions/workflows/2-commit-a-file.yml/badge.svg)
